@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ตะวัน บุ๊คสโตร์ — ร้านหนังสือคลาสสิก</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="min-h-screen bg-stone-100 text-slate-900">
+  <header class="border-b border-stone-300 bg-stone-50 shadow-2xs">
+    <nav class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-6 py-4">
+      <a href="/" class="font-serif text-xl font-bold tracking-wide text-amber-950">
+        ตะวัน บุ๊คสโตร์
+      </a>
+      <div class="flex flex-wrap items-center gap-2 text-sm font-medium">
+        <a href="/" class="rounded-md px-3 py-2 text-stone-700 hover:bg-amber-100 hover:text-amber-950">หน้าแรก</a>
+        <a href="/products" class="rounded-md px-3 py-2 text-stone-700 hover:bg-amber-100 hover:text-amber-950">สินค้า</a>
+        <a href="/cart" class="rounded-md px-3 py-2 text-stone-700 hover:bg-amber-100 hover:text-amber-950">ตะกร้า</a>
+        <a href="/admin" class="rounded-md bg-amber-900 px-3.5 py-2 text-amber-50 hover:bg-amber-950">แอดมิน</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="app" class="mx-auto max-w-5xl px-6 py-10"></main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
